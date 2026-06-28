@@ -1,14 +1,15 @@
-# Hi,I'm Rupam Malick
+# Hi, I'm Rupam Malick
 
 B.Tech computer science student
 
-currently Learning:
+Currently Learning:
 - C
 - C++
 - Data Structure and Algorithms
 
- Current Goal--
- Build a string foundation in programming and become a Software Engineer.
+ Current Goal
+ 
+ Build a strong foundation in programming and become a Software Engineer.
 
  I enjoy learning new technologies and improving my problem-solving skills.
 
