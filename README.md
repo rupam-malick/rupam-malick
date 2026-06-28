@@ -1,6 +1,6 @@
 # Hi, I'm Rupam Malick
 
-B.Tech computer science student
+B.Tech Computer Science Student
 
 Currently Learning:
 - C
